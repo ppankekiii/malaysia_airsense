@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malaysia AirSense</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.1.1/mapbox-gl.css" rel="stylesheet" />
+</head>
+<body>
+
+<header>
+    Malaysia AirSense
+</header>
+
+<div id="description">
+    Track air quality across Malaysia! Search districts to see the current Air Pollution Index (API) and get safety advice.
+</div>
+
+<div id="updateNote">
+    Data updates daily at 5AM
+</div>
+
+<!-- Top Row: Map + Search/Display/Legend -->
+<div id="topRow">
+    <!-- Map -->
+    <div id="map"></div>
+
+    <!-- Right Column -->
+    <div id="rightColumn">
+        <!-- Search Bar -->
+        <div id="searchContainer">
+            <input type="text" id="districtSearch" placeholder="Search district...">
+        </div>
+
+        <!-- District Display -->
+        <div id="districtDisplay"></div>
+
+        <!-- Legend -->
+        <div id="legend"></div>
+    </div>
+</div>
+
+<!-- Questionnaire + Alert -->
+<div id="questionRow">
+    <div id="questionnaire">
+        <h3>How are you feeling today? 😷</h3>
+        <label><input type="checkbox" class="symptom" value="Coughing"> Coughing</label>
+        <label><input type="checkbox" class="symptom" value="Throat Irritation"> Throat Irritation</label>
+        <label><input type="checkbox" class="symptom" value="Breathing Difficulty"> Breathing Difficulty</label>
+        <label><input type="checkbox" class="symptom" value="Eye Irritation"> Eye Irritation</label>
+        <label><input type="checkbox" class="symptom" value="No Symptoms"> No Symptoms</label>
+        <button id="checkHealthBtn">Check My Health</button>
+    </div>
+
+    <div id="alertBox"></div>
+</div>
+
+<footer>
+    Malaysia AirSense – Air Quality Awareness (Hackvocate 2025)
+</footer>
+
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.1.1/mapbox-gl.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
